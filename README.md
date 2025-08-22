@@ -1,2 +1,3 @@
-# arcnfttest
-arcnfttest://
+# arcnfttest://
+
+A test network for NFTs
